@@ -28,7 +28,7 @@ Screenshots often capture more than intended: an email address in a corner, a ph
 
 ## Live Demo
 
-[myhushly.vercel.app](https://myhushly.vercel.app/)
+[https://myhushly.vercel.app](https://myhushly.vercel.app/)
 
 ## Built With
 
