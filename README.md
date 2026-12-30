@@ -2,8 +2,6 @@
 
 **Make every screenshot safe to share**
 
-[**Live Demo →**](https://myhushly.vercel.app)
-
 Hushly is a browser-based privacy tool that finds potentially sensitive information in screenshots and images, lets you redact it, and exports a clean new copy.
 
 ## Overview
@@ -27,6 +25,10 @@ Screenshots often capture more than intended: an email address in a corner, a ph
 2. **Review** what was detected and mark anything missed.
 3. **Redact** with your chosen style.
 4. **Download** the new image.
+
+## Live Demo
+
+[myhushly.vercel.app](https://myhushly.vercel.app/)
 
 ## Built With
 
