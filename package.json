@@ -1,0 +1,29 @@
+{
+  "name": "hushly",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "assets": "node scripts/assets.js",
+    "predev": "npm run assets",
+    "prebuild": "npm run assets"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^6.0.2",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^8.4.6"
+  }
+}
